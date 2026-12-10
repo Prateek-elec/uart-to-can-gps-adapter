@@ -90,7 +90,7 @@ Modern flight controllers (ArduPilot, PX4) talk to GPS, compass and other periph
 <tr>
 <td width="33%" align="center"><a href="https://github.com/Prateek-elec/custom-flight-controller-pcb"><img src="https://raw.githubusercontent.com/Prateek-elec/custom-flight-controller-pcb/main/docs/banner.png" alt="STM32F405 flight controller"/></a><br/><sub><b><a href="https://github.com/Prateek-elec/custom-flight-controller-pcb">STM32F405 flight controller</a></b></sub></td>
 <td width="33%" align="center"><a href="https://github.com/Prateek-elec/single-channel-bldc-esc"><img src="https://raw.githubusercontent.com/Prateek-elec/single-channel-bldc-esc/main/docs/banner.png" alt="Single-channel BLDC ESC"/></a><br/><sub><b><a href="https://github.com/Prateek-elec/single-channel-bldc-esc">Single-channel BLDC ESC</a></b></sub></td>
-<td width="33%" align="center"><a href="https://github.com/Prateek-elec/elrs-receiver-pcb"><img src="https://raw.githubusercontent.com/Prateek-elec/elrs-receiver-pcb/main/docs/banner.png" alt="ExpressLRS receiver"/></a><br/><sub><b><a href="https://github.com/Prateek-elec/elrs-receiver-pcb">ExpressLRS receiver</a></b></sub></td>
+<td width="33%" align="center"><a href="https://github.com/Prateek-elec/zed-f9p-rtk-gps-module"><img src="https://raw.githubusercontent.com/Prateek-elec/zed-f9p-rtk-gps-module/main/docs/banner.png" alt="ZED-F9P RTK GPS module"/></a><br/><sub><b><a href="https://github.com/Prateek-elec/zed-f9p-rtk-gps-module">ZED-F9P RTK GPS module</a></b></sub></td>
 </tr>
 </table>
 
