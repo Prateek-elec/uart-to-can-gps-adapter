@@ -84,6 +84,16 @@ Modern flight controllers (ArduPilot, PX4) talk to GPS, compass and other periph
 - **No CAN terminator on board.** A CAN bus needs 120 Ω at each end; add one externally if this node sits at the end of the bus.
 - **Use a 5 V GPS**, or check that your GPS tolerates 5 V supply; the UART lines are 3.3 V logic.
 
+## More projects
+
+<table>
+<tr>
+<td width="33%" align="center"><a href="https://github.com/Prateek-elec/custom-flight-controller-pcb"><img src="https://raw.githubusercontent.com/Prateek-elec/custom-flight-controller-pcb/main/docs/banner.png" alt="STM32F405 flight controller"/></a><br/><sub><b><a href="https://github.com/Prateek-elec/custom-flight-controller-pcb">STM32F405 flight controller</a></b></sub></td>
+<td width="33%" align="center"><a href="https://github.com/Prateek-elec/single-channel-bldc-esc"><img src="https://raw.githubusercontent.com/Prateek-elec/single-channel-bldc-esc/main/docs/banner.png" alt="Single-channel BLDC ESC"/></a><br/><sub><b><a href="https://github.com/Prateek-elec/single-channel-bldc-esc">Single-channel BLDC ESC</a></b></sub></td>
+<td width="33%" align="center"><a href="https://github.com/Prateek-elec/elrs-receiver-pcb"><img src="https://raw.githubusercontent.com/Prateek-elec/elrs-receiver-pcb/main/docs/banner.png" alt="ExpressLRS receiver"/></a><br/><sub><b><a href="https://github.com/Prateek-elec/elrs-receiver-pcb">ExpressLRS receiver</a></b></sub></td>
+</tr>
+</table>
+
 ## License
 
 [MIT](LICENSE) © Prateek Sarkar
@@ -93,5 +103,9 @@ Modern flight controllers (ArduPilot, PX4) talk to GPS, compass and other periph
 <div align="center">
 
 **If this helps your CAN build, give it a ⭐.** More boards: [github.com/Prateek-elec](https://github.com/Prateek-elec)
+
+[![Share on X](https://img.shields.io/badge/share%20on-X-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/intent/tweet?text=UART-to-CAN%20GPS%20adapter%2C%20open%20source%20on%20GitHub&url=https%3A%2F%2Fgithub.com%2FPrateek-elec%2Fuart-to-can-gps-adapter)
+[![Share on LinkedIn](https://img.shields.io/badge/share%20on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fgithub.com%2FPrateek-elec%2Fuart-to-can-gps-adapter)
+[![Follow](https://img.shields.io/badge/follow-@Prateek--elec-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Prateek-elec)
 
 </div>
