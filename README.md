@@ -84,6 +84,31 @@ Modern flight controllers (ArduPilot, PX4) talk to GPS, compass and other periph
 - **No CAN terminator on board.** A CAN bus needs 120 Ω at each end; add one externally if this node sits at the end of the bus.
 - **Use a 5 V GPS**, or check that your GPS tolerates 5 V supply; the UART lines are 3.3 V logic.
 
+## Applications
+
+- Converting a UART GPS into a DroneCAN GPS node
+- Freeing autopilot UARTs by moving peripherals to CAN
+- Starting point for AP_Periph style CAN nodes
+
+## FAQ
+
+<details><summary><b>What is DroneCAN?</b></summary>
+
+The CAN protocol used by ArduPilot and PX4 peripherals (GPS, compass, ESC, power).
+
+</details>
+
+<details><summary><b>Which firmware?</b></summary>
+
+An STM32F103 CAN node is the classic target for ArduPilot AP_Periph.
+
+</details>
+
+## Related searches
+
+If you were looking for any of these, you are in the right place: **UART to CAN GPS** · **DroneCAN GPS adapter** · **STM32F103 CAN node** · **AP_Periph board** · **Pixhawk CAN GPS**.
+
+
 ## More projects
 
 <table>
