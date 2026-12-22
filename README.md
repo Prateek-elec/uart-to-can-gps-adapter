@@ -80,7 +80,7 @@ Modern flight controllers (ArduPilot, PX4) talk to GPS, compass and other periph
 
 ## Notes and next steps
 
-- **Firmware isn't included yet.** The hardware suits a DroneCAN GPS node; ArduPilot's [AP_Periph](https://ardupilot.org/dev/docs/ap-periph.html) firmware already runs on STM32F103 GPS boards and is the natural starting point.
+- **Firmware isn't included yet.** The hardware suits a DroneCAN GPS node; ArduPilot's [AP_Periph](https://ardupilot.org/copter/docs/common-uavcan-adapter-node.html) firmware already runs on STM32F103 GPS boards and is the natural starting point.
 - **No CAN terminator on board.** A CAN bus needs 120 Ω at each end; add one externally if this node sits at the end of the bus.
 - **Use a 5 V GPS**, or check that your GPS tolerates 5 V supply; the UART lines are 3.3 V logic.
 
